@@ -1,0 +1,112 @@
+JOB TITLE: Senior Backend Engineer
+
+COMPANY: CloudTech Solutions
+LOCATION: San Francisco, CA (Hybrid)
+EMPLOYMENT TYPE: Full-Time
+SALARY RANGE: $140,000 - $180,000
+
+ABOUT US
+CloudTech Solutions is a leading provider of cloud-based enterprise software solutions. We help businesses transform their operations through innovative technology and scalable infrastructure. Our team of 200+ engineers works on cutting-edge projects that impact millions of users worldwide.
+
+JOB DESCRIPTION
+We are seeking an experienced Senior Backend Engineer to join our Platform Engineering team. You will be responsible for designing, developing, and maintaining scalable backend services that power our cloud infrastructure. This role requires strong technical expertise, leadership skills, and a passion for building high-performance systems.
+
+KEY RESPONSIBILITIES
+- Design and develop scalable backend services and APIs using modern technologies
+- Lead technical discussions and provide architectural guidance to the team
+- Build and maintain microservices architecture using Docker and Kubernetes
+- Optimize database performance and implement efficient data storage solutions
+- Collaborate with frontend engineers, product managers, and DevOps teams
+- Mentor junior engineers and conduct code reviews
+- Participate in on-call rotation to ensure system reliability
+- Write clean, maintainable, and well-documented code
+- Implement monitoring, logging, and alerting solutions
+- Stay updated with industry trends and best practices
+
+REQUIRED QUALIFICATIONS
+- Bachelor's degree in Computer Science or related field
+- 5+ years of professional software development experience
+- Strong proficiency in Python, Go, or Java
+- Extensive experience with backend frameworks (Django, Flask, FastAPI, Spring Boot)
+- Deep understanding of RESTful API design and implementation
+- Hands-on experience with SQL databases (PostgreSQL, MySQL)
+- Experience with NoSQL databases (MongoDB, Redis, DynamoDB)
+- Proficiency with Docker and container orchestration (Kubernetes)
+- Strong knowledge of AWS cloud services (EC2, S3, Lambda, RDS, ECS)
+- Experience with CI/CD pipelines and DevOps practices
+- Excellent problem-solving and debugging skills
+- Strong communication and collaboration abilities
+- Experience leading technical projects and mentoring team members
+
+PREFERRED QUALIFICATIONS
+- Master's degree in Computer Science or related field
+- Experience with GraphQL and event-driven architectures
+- Knowledge of message queues (RabbitMQ, Kafka, SQS)
+- Experience with Terraform or other Infrastructure as Code tools
+- Familiarity with monitoring tools (Prometheus, Grafana, DataDog)
+- Contributions to open-source projects
+- AWS certifications (Solutions Architect, Developer)
+- Experience with Agile/Scrum methodologies
+- Background in system design and distributed systems
+
+TECHNICAL SKILLS REQUIRED
+- Programming: Python, Go, Java
+- Frameworks: Django, Flask, FastAPI, Spring Boot
+- Databases: PostgreSQL, MySQL, MongoDB, Redis
+- Cloud: AWS (EC2, S3, Lambda, RDS, ECS, CloudFormation)
+- DevOps: Docker, Kubernetes, Jenkins, GitLab CI, GitHub Actions
+- Tools: Git, Linux, Nginx, REST APIs, GraphQL
+- Architecture: Microservices, Event-driven, Serverless
+
+WHAT WE OFFER
+- Competitive salary and equity compensation
+- Comprehensive health, dental, and vision insurance
+- 401(k) with company match
+- Flexible work arrangements (hybrid model)
+- Professional development budget ($2,000/year)
+- Unlimited PTO policy
+- Modern office with free meals and snacks
+- Collaborative and inclusive work environment
+- Opportunities for career growth and advancement
+- Latest technology and tools
+- Regular team events and activities
+
+WORK ENVIRONMENT
+- Hybrid work model: 3 days in office, 2 days remote
+- Collaborative team culture with regular knowledge sharing sessions
+- Fast-paced startup environment within an established company
+- Opportunity to work on challenging technical problems
+- Direct impact on product direction and architecture decisions
+
+INTERVIEW PROCESS
+1. Initial phone screen with recruiter (30 minutes)
+2. Technical phone interview (60 minutes)
+3. Virtual onsite interviews (4 hours)
+   - System design interview
+   - Coding interview
+   - Behavioral interview
+   - Team fit interview
+4. Final conversation with hiring manager
+
+HOW TO APPLY
+Please submit your resume, cover letter, and links to your GitHub profile or portfolio. We review applications on a rolling basis and aim to respond within 5 business days.
+
+CloudTech Solutions is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.
+
+REQUIRED EXPERIENCE
+- 5+ years in backend development
+- 2+ years with cloud platforms (AWS preferred)
+- 2+ years with containerization (Docker/Kubernetes)
+- Experience leading technical projects
+- Track record of building scalable systems
+
+ELIGIBILITY
+- Must be authorized to work in the United States
+- Willing to work in San Francisco Bay Area (hybrid)
+- Available to start within 4-6 weeks
+
+APPLICATION DEADLINE: Open until filled
+START DATE: Flexible, ideally within 4-6 weeks of offer acceptance
+
+Contact: careers@cloudtechsolutions.com
+Website: www.cloudtechsolutions.com

@@ -1,0 +1,56 @@
+SARAH JOHNSON
+Full Stack Developer
+sarah.johnson@email.com | (555) 987-6543 | Portfolio: sarahjohnson.dev
+
+SUMMARY
+Creative and detail-oriented Full Stack Developer with 4 years of experience building modern web applications. Passionate about creating user-friendly interfaces and efficient backend systems. Strong problem-solving skills and ability to work in fast-paced environments.
+
+SKILLS
+Languages: JavaScript, Python, HTML, CSS, SQL
+Frontend: React, Vue.js, Bootstrap, Tailwind CSS, jQuery
+Backend: Node.js, Express, Python Flask
+Databases: MySQL, MongoDB, SQLite
+Tools: Git, VS Code, Postman, npm, Webpack
+Other: REST APIs, Responsive Design, Agile Methodology
+
+WORK EXPERIENCE
+
+Full Stack Developer | WebDev Agency | New York, NY
+March 2021 - Present
+- Develop and maintain client websites using React and Node.js
+- Create responsive designs that work across desktop, tablet, and mobile devices
+- Build RESTful APIs for data management and third-party integrations
+- Collaborate with designers to implement pixel-perfect UI components
+- Manage MySQL databases and write optimized SQL queries
+- Participate in daily standups and sprint planning meetings
+
+Junior Web Developer | Creative Studios | Boston, MA
+July 2019 - February 2021
+- Built interactive web pages using HTML, CSS, and JavaScript
+- Implemented frontend features using Vue.js framework
+- Worked with backend team to integrate APIs
+- Fixed bugs and improved website performance
+- Assisted in testing and quality assurance
+
+EDUCATION
+
+Bachelor of Arts in Information Technology
+Boston University | Graduated: May 2019
+Dean's List: Fall 2017, Spring 2018
+
+PERSONAL PROJECTS
+
+Recipe Sharing Platform
+- Built a full-stack application where users can share and discover recipes
+- Technologies: React, Node.js, Express, MongoDB
+- Features: User authentication, image upload, search functionality
+
+Portfolio Website
+- Created personal portfolio to showcase projects and skills
+- Responsive design with modern UI/UX principles
+- Deployed on Netlify with custom domain
+
+ADDITIONAL INFORMATION
+- Completed online courses in React Advanced Patterns and Node.js Best Practices
+- Active member of local JavaScript meetup group
+- Volunteer web developer for non-profit organizations

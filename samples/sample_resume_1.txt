@@ -1,0 +1,76 @@
+JOHN DOE
+Senior Software Engineer
+Email: john.doe@email.com | Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/johndoe | GitHub: github.com/johndoe
+
+PROFESSIONAL SUMMARY
+Experienced Senior Software Engineer with 7+ years of expertise in full-stack development, cloud architecture, and team leadership. Proven track record of building scalable applications using modern technologies and leading cross-functional teams to deliver high-quality software solutions.
+
+TECHNICAL SKILLS
+Programming Languages: Python, JavaScript, TypeScript, Java, Go
+Frontend: React, Angular, Vue.js, HTML5, CSS3, Redux
+Backend: Node.js, Express, Django, Flask, FastAPI, Spring Boot
+Databases: PostgreSQL, MySQL, MongoDB, Redis, DynamoDB
+Cloud & DevOps: AWS (EC2, S3, Lambda, RDS), Docker, Kubernetes, Jenkins, CI/CD
+Tools & Others: Git, REST APIs, GraphQL, Microservices, Agile/Scrum
+
+PROFESSIONAL EXPERIENCE
+
+Senior Software Engineer | Tech Solutions Inc. | San Francisco, CA
+January 2020 - Present
+- Led a team of 5 engineers in developing a cloud-native e-commerce platform serving 100K+ daily users
+- Architected and implemented microservices architecture using Docker and Kubernetes, reducing deployment time by 60%
+- Developed RESTful APIs using FastAPI and Node.js, handling 1M+ requests per day
+- Implemented CI/CD pipelines using Jenkins and GitHub Actions, improving release frequency by 40%
+- Mentored junior developers and conducted code reviews to maintain high code quality standards
+- Collaborated with product managers and designers to deliver features aligned with business goals
+
+Software Engineer | Digital Innovations LLC | Austin, TX
+June 2017 - December 2019
+- Built responsive web applications using React and Redux, improving user engagement by 35%
+- Developed backend services using Python Django and PostgreSQL for data management
+- Integrated third-party APIs including payment gateways (Stripe, PayPal) and authentication services
+- Optimized database queries and implemented caching strategies, reducing page load time by 50%
+- Participated in Agile ceremonies and contributed to sprint planning and retrospectives
+
+Junior Software Developer | StartUp Ventures | Remote
+August 2015 - May 2017
+- Developed full-stack web applications using JavaScript, Node.js, and MongoDB
+- Created automated testing suites using Jest and Selenium, achieving 85% code coverage
+- Collaborated with cross-functional teams to gather requirements and deliver solutions
+- Fixed bugs and implemented new features based on user feedback
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+State University of California | Graduated: May 2015
+GPA: 3.7/4.0
+Relevant Coursework: Data Structures, Algorithms, Database Systems, Software Engineering
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect - Associate (2021)
+- Certified Kubernetes Administrator (CKA) (2022)
+- MongoDB Certified Developer (2020)
+
+PROJECTS
+
+E-Commerce Platform (2020-2022)
+- Built a scalable e-commerce platform using React, Node.js, and PostgreSQL
+- Implemented payment processing, inventory management, and order tracking features
+- Deployed on AWS using EC2, RDS, and S3 with auto-scaling capabilities
+
+Real-Time Chat Application (2019)
+- Developed a real-time messaging application using WebSockets and Redis
+- Implemented user authentication, message encryption, and file sharing features
+- Supported 10K+ concurrent users with low latency
+
+ACHIEVEMENTS
+- Reduced application response time by 70% through performance optimization
+- Successfully migrated legacy monolithic application to microservices architecture
+- Received "Employee of the Year" award in 2021 for outstanding contributions
+
+LANGUAGES
+English (Native), Spanish (Conversational)
+
+INTERESTS
+Open source contribution, Machine Learning, Cloud Computing, Tech Blogging

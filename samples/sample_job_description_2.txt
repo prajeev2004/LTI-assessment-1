@@ -1,0 +1,42 @@
+POSITION: Machine Learning Engineer
+
+COMPANY: AI Innovations Corp
+LOCATION: Seattle, WA
+TYPE: Full-Time
+
+ABOUT THE ROLE
+We are looking for a talented Machine Learning Engineer to join our AI Research team. You will work on cutting-edge ML projects including natural language processing, computer vision, and recommendation systems.
+
+REQUIREMENTS
+- Master's or PhD in Computer Science, Machine Learning, or related field
+- 3+ years of experience in machine learning and deep learning
+- Strong programming skills in Python
+- Experience with TensorFlow, PyTorch, or Keras
+- Knowledge of NLP techniques and transformers
+- Experience with computer vision and image processing
+- Familiarity with cloud platforms (AWS, GCP, or Azure)
+- Strong mathematical background in statistics and linear algebra
+- Experience with data preprocessing and feature engineering
+- Ability to deploy ML models to production
+
+PREFERRED SKILLS
+- Experience with large language models (LLMs)
+- Knowledge of MLOps and model monitoring
+- Publications in top-tier ML conferences
+- Experience with distributed training
+- Familiarity with Docker and Kubernetes
+
+RESPONSIBILITIES
+- Design and implement machine learning models
+- Conduct experiments and analyze results
+- Optimize model performance and accuracy
+- Deploy models to production environments
+- Collaborate with data scientists and engineers
+- Stay updated with latest ML research
+
+BENEFITS
+- Competitive salary ($150K - $200K)
+- Health insurance
+- Stock options
+- Remote work options
+- Learning and development budget
