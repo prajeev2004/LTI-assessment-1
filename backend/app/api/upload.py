@@ -64,6 +64,11 @@ async def upload_documents(
         )
     
     except Exception as e:
-        if os.path.exists(temp_dir):
+        print(f"ERROR in upload endpoint: {str(e)}")
+        print(f"Error type: {type(e).__name__}")
+        import traceback
+        traceback.print_exc()
+        
+        if 'temp_dir' in locals() and os.path.exists(temp_dir):
             shutil.rmtree(temp_dir)
         raise HTTPException(status_code=500, detail=str(e))
